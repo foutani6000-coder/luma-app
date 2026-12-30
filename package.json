@@ -1,1 +1,21 @@
-{"name":"luma","version":"1.0.0","type":"module","engines":{"node":"24.x"},"scripts":{"start":"node boot.mjs"},"dependencies":{"adm-zip":"^0.5.16","express":"^5.3.0","socket.io":"^4.8.4"}}
+{
+  "name": "luma-server",
+  "version": "2.0.0",
+  "description": "Luma Live Server — Real-time Audio Rooms, Frame-by-Frame Camera/Face Streaming, WebRTC Signaling, Games, Gifts & Chat",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "setup-bot": "node server.js --setup-bot"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "socket.io": "^4.8.1"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "private": true
+}
