@@ -205,7 +205,7 @@ const createProfile = (name, pic = 0, flag = '🌐', bio = '') => ({
   flag,
   xp: 0,
   bio,
-  coins: 0,
+  coins: 20000, // welcome gift for every new user
   paid: 0,
   received: 0,
   following: [],
